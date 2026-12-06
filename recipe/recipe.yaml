@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.20.0"
+  version: "1.21.0"
 
 package:
   name: straindesign-cobra
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/straindesign/straindesign-${{ version }}.tar.gz
-  sha256: a58404491a44470498ffd51e4a6a1321a68df12bfc1101409c62ed8503899f56
+  sha256: 047dabab411dd02339fb34aa010e535bd81eb99275b342a435134eb559826dc9
 
 build:
   number: 0
